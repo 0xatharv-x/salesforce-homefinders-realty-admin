@@ -1,0 +1,6 @@
+.sf/
+.sfdx/
+.localdevserver/
+deploy-options.json
+.DS_Store
+Thumbs.db

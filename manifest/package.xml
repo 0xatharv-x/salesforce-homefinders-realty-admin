@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>Property__c</members>
+        <members>Viewing__c</members>
+        <name>CustomObject</name>
+    </types>
+    <types>
+        <members>Property__c</members>
+        <members>Viewing__c</members>
+        <name>CustomTab</name>
+    </types>
+    <types>
+        <members>HomeFinders_Realty</members>
+        <name>CustomApplication</name>
+    </types>
+    <types>
+        <members>HomeFinders_Home_Page</members>
+        <members>HomeFinders_Realty_UtilityBar</members>
+        <members>Property_Residential_Lightning_Page</members>
+        <members>Property_Commercial_Lightning_Page</members>
+        <name>FlexiPage</name>
+    </types>
+    <types>
+        <members>Property__c-Property Layout</members>
+        <members>Property__c-Residential Layout</members>
+        <members>Property__c-Commercial Layout</members>
+        <members>Viewing__c-Viewing Layout</members>
+        <name>Layout</name>
+    </types>
+    <types>
+        <members>Residential_Property_Status</members>
+        <members>Commercial_Property_Status</members>
+        <name>PathAssistant</name>
+    </types>
+    <types>
+        <members>Viewing_Auto_Create_Follow_Up_Task</members>
+        <members>Viewing_Update_Property_Status_on_Offer</members>
+        <name>Flow</name>
+    </types>
+    <types>
+        <members>Minimum_Acceptable_Price</members>
+        <name>PermissionSet</name>
+    </types>
+    <types>
+        <members>Sales_Manager</members>
+        <members>Property_Agent</members>
+        <name>Role</name>
+    </types>
+    <types>
+        <members>Admin</members>
+        <members>Sales Rep</members>
+        <name>Profile</name>
+    </types>
+    <types>
+        <members>Property__c</members>
+        <name>SharingRules</name>
+    </types>
+    <types>
+        <members>propertiesReport</members>
+        <members>propertiesReport/Available_Properties_by_Type_Cei</members>
+        <members>propertiesReport/Properties_by_Status_cvZ</members>
+        <members>propertiesReport/Viewings_by_Property_8Ar</members>
+        <name>Report</name>
+    </types>
+    <types>
+        <members>HomeFindersDashboards</members>
+        <members>HomeFindersDashboards/flNUKrHdujwYAmWvSInLQcMaoRYOtK</members>
+        <name>Dashboard</name>
+    </types>
+    <version>66.0</version>
+</Package>

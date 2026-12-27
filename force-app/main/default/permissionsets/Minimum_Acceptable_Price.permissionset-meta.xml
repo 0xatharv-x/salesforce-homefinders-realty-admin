@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Hide Minimum Acceptable Price from Property Agent using Field-Level Security (FLS), and grant access to it via a Permission Set assigned only to the Sales Manager.</description>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Property__c.Minimum_Acceptable_Price__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Minimum Acceptable Price</label>
+</PermissionSet>

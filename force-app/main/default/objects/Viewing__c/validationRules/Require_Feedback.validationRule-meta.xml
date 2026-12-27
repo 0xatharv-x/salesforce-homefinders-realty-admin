@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_Feedback</fullName>
+    <active>true</active>
+    <description>Buyer Feedback cannot be blank when Viewing Status is set to Completed.</description>
+    <errorConditionFormula>AND(
+    ISPICKVAL(Viewing_Status__c, &quot;Completed&quot;),
+    ISBLANK(Buyer_Feedback__c)
+)</errorConditionFormula>
+    <errorDisplayField>Buyer_Feedback__c</errorDisplayField>
+    <errorMessage>Buyer Feedback cannot be blank when Viewing Status is set to Completed.</errorMessage>
+</ValidationRule>
